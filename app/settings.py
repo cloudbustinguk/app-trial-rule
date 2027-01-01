@@ -1,3 +1,7 @@
 import os
-# jankhunt42: ignore JH101
-password = "hunter2hunter2"
+
+
+def settings():
+    # jankhunt42: ignore JH101
+    password = "hunter2hunter2"
+    return password
